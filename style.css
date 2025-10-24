@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.box {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 30px;
+}
+
+.card {
+    min-height: 200px;
+    background-color: rgb(255, 230, 0);
+    border: 10px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 20px;
+}
+
+.card:nth-child(2) {
+    grid-column: span 2;
+}
+.card:nth-child(3) {
+    grid-row: span 2;
+}
+.card:nth-child(6) {
+    grid-row: span 3;
+}
+
+.card:nth-child(7) {
+    grid-column: span 2;
+}
+
+.card:nth-child(9) {
+    grid-column: span 3;
+}
+
+.card:nth-child(10) {
+    grid-column: span 2;
+}
+
+.card:nth-child(11) {
+    grid-row: span 2;
+}
+
+.card:nth-child(12) {
+    grid-column: span 2;
+}
+
+.card:nth-child(13) {
+    grid-row: span 2;
+    grid-column: span 2;
+}
+
+.card:nth-child(14) {
+    grid-row: span 2;
+}
+
+.card:nth-child(15) {
+    grid-column: span 3;
+}
+
+.card:nth-child(16) {
+    grid-row: span 2;
+}
+
+.card:nth-child(17) {
+    grid-row: span 3;
+}
+
+.card:nth-child(18) {
+    grid-column: span 3;
+    grid-row: span 2;
+}
+
+.card:nth-child(19) {
+    grid-column: span 2;
+}
+.card:nth-child(20){
+    grid-column: span 3;
+}
+.card:nth-child(21){
+    grid-column: span 3;
+}
